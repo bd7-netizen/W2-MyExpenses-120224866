@@ -1,0 +1,3 @@
+package com.example.myexpenses;
+import android.content.Context; import androidx.room.*;
+@Database(entities={Category.class,Expense.class},version=1,exportSchema=false) public abstract class ExpenseDatabase extends RoomDatabase { public abstract CategoryDao categoryDao(); public abstract ExpenseDao expenseDao(); private static volatile ExpenseDatabase INSTANCE; static ExpenseDatabase getDatabase(Context c){if(INSTANCE==null) synchronized(ExpenseDatabase.class){if(INSTANCE==null) INSTANCE=Room.databaseBuilder(c.getApplicationContext(),ExpenseDatabase.class,"expenses.db").build();} return INSTANCE;} }

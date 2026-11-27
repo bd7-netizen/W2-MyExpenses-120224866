@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+id addCategoryButton
+id addExpenseButton
+id budgetInput
+id categoryName
+id categoryRecycler
+id categoryTotal
+id deleteCategoryButton
+id deleteExpenseButton
+id expenseAmount
+id expenseAmountText
+id expenseRecycler
+id expenseTitle
+id expenseTitleText
+id nameInput
+id titleText
+id totalText
+layout activity_expenses
+layout activity_main
+layout item_category
+layout item_expense
+style AppTheme

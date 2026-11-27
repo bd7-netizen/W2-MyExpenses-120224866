@@ -1,0 +1,39 @@
+com.example.myexpenses.app-core-runtime-2.2.0-0 C:\Users\TOP\.gradle\caches\9.3.0\transforms\0170b9bf8b7f3c782f54cbd92070d98f\workspace\transformed\core-runtime-2.2.0\res
+com.example.myexpenses.app-cardview-1.0.0-1 C:\Users\TOP\.gradle\caches\9.3.0\transforms\01c938035641bfc8bf591da8e5f3bc41\workspace\transformed\cardview-1.0.0\res
+com.example.myexpenses.app-transition-1.5.0-2 C:\Users\TOP\.gradle\caches\9.3.0\transforms\0bc7e4a5d9acf11cbcd0ad9433faafef\workspace\transformed\transition-1.5.0\res
+com.example.myexpenses.app-savedstate-1.2.1-3 C:\Users\TOP\.gradle\caches\9.3.0\transforms\0d2a1a98143e616e7ffb08b034cb009f\workspace\transformed\savedstate-1.2.1\res
+com.example.myexpenses.app-lifecycle-process-2.8.4-4 C:\Users\TOP\.gradle\caches\9.3.0\transforms\0f5104dd1dc41d829c2843ae7e889506\workspace\transformed\lifecycle-process-2.8.4\res
+com.example.myexpenses.app-appcompat-resources-1.7.0-5 C:\Users\TOP\.gradle\caches\9.3.0\transforms\25485b3cd316c4511a66031252f83243\workspace\transformed\appcompat-resources-1.7.0\res
+com.example.myexpenses.app-emoji2-views-helper-1.3.0-6 C:\Users\TOP\.gradle\caches\9.3.0\transforms\2b4755b426e59e28e9c53a8bfd18a1d8\workspace\transformed\emoji2-views-helper-1.3.0\res
+com.example.myexpenses.app-fragment-1.5.4-7 C:\Users\TOP\.gradle\caches\9.3.0\transforms\34c79c9fa338d9993db8158adb8c156a\workspace\transformed\fragment-1.5.4\res
+com.example.myexpenses.app-constraintlayout-2.0.1-8 C:\Users\TOP\.gradle\caches\9.3.0\transforms\39bdf344cfad0ee94544d1534e611852\workspace\transformed\constraintlayout-2.0.1\res
+com.example.myexpenses.app-recyclerview-1.3.2-9 C:\Users\TOP\.gradle\caches\9.3.0\transforms\39fde65676d68d91f0327166203f1646\workspace\transformed\recyclerview-1.3.2\res
+com.example.myexpenses.app-drawerlayout-1.1.1-10 C:\Users\TOP\.gradle\caches\9.3.0\transforms\5f56ca75f1871e062ab9e8d258bd2670\workspace\transformed\drawerlayout-1.1.1\res
+com.example.myexpenses.app-lifecycle-viewmodel-savedstate-2.8.4-11 C:\Users\TOP\.gradle\caches\9.3.0\transforms\679323cbd821c9a03f5e2e544e46a44f\workspace\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.example.myexpenses.app-core-1.13.0-12 C:\Users\TOP\.gradle\caches\9.3.0\transforms\67a7b779a6fdf04f34129bc25f63c914\workspace\transformed\core-1.13.0\res
+com.example.myexpenses.app-lifecycle-livedata-core-ktx-2.8.4-13 C:\Users\TOP\.gradle\caches\9.3.0\transforms\746454a9cdbbbc104da79b2b5e2d51c8\workspace\transformed\lifecycle-livedata-core-ktx-2.8.4\res
+com.example.myexpenses.app-material-1.12.0-14 C:\Users\TOP\.gradle\caches\9.3.0\transforms\7de19f47d668e1eb37cacb17c3a7a18e\workspace\transformed\material-1.12.0\res
+com.example.myexpenses.app-activity-1.8.0-15 C:\Users\TOP\.gradle\caches\9.3.0\transforms\8689989d22522f903644062d089a5871\workspace\transformed\activity-1.8.0\res
+com.example.myexpenses.app-annotation-experimental-1.4.0-16 C:\Users\TOP\.gradle\caches\9.3.0\transforms\a258f449efc488e36c59c43eafb52bac\workspace\transformed\annotation-experimental-1.4.0\res
+com.example.myexpenses.app-startup-runtime-1.1.1-17 C:\Users\TOP\.gradle\caches\9.3.0\transforms\ab6eb48b2223fd4b2b35fc441ecf9b8a\workspace\transformed\startup-runtime-1.1.1\res
+com.example.myexpenses.app-lifecycle-runtime-release-18 C:\Users\TOP\.gradle\caches\9.3.0\transforms\ae8a74e63f220ef4a311105fc97d2a4b\workspace\transformed\lifecycle-runtime-release\res
+com.example.myexpenses.app-customview-poolingcontainer-1.0.0-19 C:\Users\TOP\.gradle\caches\9.3.0\transforms\b0b0138dd6bbae34e7d37a863c126a0a\workspace\transformed\customview-poolingcontainer-1.0.0\res
+com.example.myexpenses.app-core-ktx-1.13.0-20 C:\Users\TOP\.gradle\caches\9.3.0\transforms\b4786b0e42a4debc870f220d20756741\workspace\transformed\core-ktx-1.13.0\res
+com.example.myexpenses.app-viewpager2-1.1.0-beta02-21 C:\Users\TOP\.gradle\caches\9.3.0\transforms\bd329628e1ef8ca241055671978b465f\workspace\transformed\viewpager2-1.1.0-beta02\res
+com.example.myexpenses.app-profileinstaller-1.3.1-22 C:\Users\TOP\.gradle\caches\9.3.0\transforms\ce77056538a175436d36d770acd76fcb\workspace\transformed\profileinstaller-1.3.1\res
+com.example.myexpenses.app-lifecycle-livedata-core-2.8.4-23 C:\Users\TOP\.gradle\caches\9.3.0\transforms\d45821951650ce1b1c98444da2421a1e\workspace\transformed\lifecycle-livedata-core-2.8.4\res
+com.example.myexpenses.app-appcompat-1.7.0-24 C:\Users\TOP\.gradle\caches\9.3.0\transforms\df1cb0ff325af01fa240fdc5eaf35675\workspace\transformed\appcompat-1.7.0\res
+com.example.myexpenses.app-sqlite-framework-2.4.0-25 C:\Users\TOP\.gradle\caches\9.3.0\transforms\e03f4d426ecc9c1e87d9202ecd7f3cf0\workspace\transformed\sqlite-framework-2.4.0\res
+com.example.myexpenses.app-emoji2-1.3.0-26 C:\Users\TOP\.gradle\caches\9.3.0\transforms\e18e151c085c304f78f3ac2ab9eba16e\workspace\transformed\emoji2-1.3.0\res
+com.example.myexpenses.app-lifecycle-livedata-2.8.4-27 C:\Users\TOP\.gradle\caches\9.3.0\transforms\e7a6be69ad5b61905849d7bcd3f27f79\workspace\transformed\lifecycle-livedata-2.8.4\res
+com.example.myexpenses.app-coordinatorlayout-1.1.0-28 C:\Users\TOP\.gradle\caches\9.3.0\transforms\e868dca8c67c7e22ce51b9b9e16c685d\workspace\transformed\coordinatorlayout-1.1.0\res
+com.example.myexpenses.app-sqlite-2.4.0-29 C:\Users\TOP\.gradle\caches\9.3.0\transforms\ed3287bc0029a4be4da8758c76ed7191\workspace\transformed\sqlite-2.4.0\res
+com.example.myexpenses.app-room-runtime-2.6.1-30 C:\Users\TOP\.gradle\caches\9.3.0\transforms\f5bb5b5da1eb35cb6fe68c3a745c2809\workspace\transformed\room-runtime-2.6.1\res
+com.example.myexpenses.app-lifecycle-viewmodel-release-31 C:\Users\TOP\.gradle\caches\9.3.0\transforms\fc850745d703f4744e21cc25b9f70093\workspace\transformed\lifecycle-viewmodel-release\res
+com.example.myexpenses.app-pngs-32 C:\Users\TOP\Downloads\MyExpenses (1)\MyExpenses\app\build\generated\res\pngs\debug
+com.example.myexpenses.app-resValues-33 C:\Users\TOP\Downloads\MyExpenses (1)\MyExpenses\app\build\generated\res\resValues\debug
+com.example.myexpenses.app-packageDebugResources-34 C:\Users\TOP\Downloads\MyExpenses (1)\MyExpenses\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.myexpenses.app-packageDebugResources-35 C:\Users\TOP\Downloads\MyExpenses (1)\MyExpenses\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.myexpenses.app-debug-36 C:\Users\TOP\Downloads\MyExpenses (1)\MyExpenses\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.myexpenses.app-debug-37 C:\Users\TOP\Downloads\MyExpenses (1)\MyExpenses\app\src\debug\res
+com.example.myexpenses.app-main-38 C:\Users\TOP\Downloads\MyExpenses (1)\MyExpenses\app\src\main\res

@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.myexpenses.app-debug-36:/layout_activity_expenses.xml.flat",
+        "source": "com.example.myexpenses.app-main-38:/layout/activity_expenses.xml"
+    },
+    {
+        "merged": "com.example.myexpenses.app-debug-36:/layout_item_category.xml.flat",
+        "source": "com.example.myexpenses.app-main-38:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.example.myexpenses.app-debug-36:/layout_item_expense.xml.flat",
+        "source": "com.example.myexpenses.app-main-38:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.myexpenses.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.myexpenses.app-main-38:/layout/activity_main.xml"
+    }
+]
